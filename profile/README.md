@@ -1,5 +1,10 @@
 <div align="center">
-  <a href="https://cyshield.com"><img src="https://cyshield.com/images/cyshield-logo.jpg" alt="Cyshield" /></a>
+  <a href="https://cyshield.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cyshield-logo-dark.svg">
+      <img src="https://cyshield.com/images/cyshield-logo.jpg" alt="Cyshield" />
+    </picture>
+  </a>
 </div>
 
 ## 👋 Welcome
